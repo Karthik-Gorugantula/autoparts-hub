@@ -24,7 +24,7 @@ The checked-in Compose file currently pins PostgreSQL 17, Redis 7.4, and Apache 
 									  +--> [Kafka]  +--> [PostgreSQL / Redis]
 ```
 
-This is a conceptual target, not a diagram of currently running application services. See [System Architecture](docs/architecture/system-architecture.md) for the design and the known implementation gaps.
+This is a conceptual target, not a diagram of currently running application services. See `docs/architecture/system-architecture.md` for the design and the known implementation gaps.
 
 ## Repository structure
 
