@@ -7,7 +7,7 @@
 
 AutoParts Hub is designed as an automotive spare-parts marketplace. A customer should be able to browse parts, check availability, manage a cart, submit an order, complete payment, and receive updates. The repository lays out service areas for these capabilities and a local infrastructure stack, but it does not currently contain application source, build manifests, runtime service configuration, or a frontend implementation. Therefore, the flows and boundaries below describe the intended design, not verified runtime behavior.
 
-The target runtime uses a React client, an API gateway, independently deployable Spring Boot services, PostgreSQL and Redis for state, and Kafka for asynchronous events. A service discovery server is also represented in the repository. See [ADR-001](../adr/ADR-001-microservices-architecture.md) for the architecture decision and trade-offs.
+The target runtime uses a React client, an API gateway, independently deployable Spring Boot services, PostgreSQL and Redis for state, and Kafka for asynchronous events. A service discovery server is also represented in the repository. See `docs/adr/ADR-001-microservices-architecture.md` for the architecture decision and trade-offs.
 
 ## Client-to-gateway request flow
 
